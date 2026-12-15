@@ -1,5 +1,7 @@
 # chordTabsToPrintables
 
+> **Archived.** This project is no longer maintained. Its successor is [Akkoord](https://github.com/stronk-dev/Akkoord).
+
 This program converts source (guitar) tablature to printable formats
 
 First it separates the input into metadata and [sections]
